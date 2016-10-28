@@ -9,3 +9,7 @@ Arguments: -all, -id, -idx
 #GainLoss
 
 Arguments: file name for output data
+
+#Score
+
+#Retrieve
