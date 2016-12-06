@@ -53,7 +53,12 @@
 ## Quit
 	Exit the application
 ## Report
-	Generate various reports on the data
+	Generate various reports on the data. The first argument will be the name of the file to use. Other arguments can appear in any order and may be:
+* save
+* branchcutting
+* likelihood
+* lh2
+
 ## Retrieve
 	Restore program state from a file
 ## Rootdist
