@@ -8,5 +8,5 @@ Solution: Autoconf
 
 Usages:
   * Dirent and sys stat, standard linux libraries not available on Windows
-  * MKL, blas
+  * MKL, blas (AX_BLAS seems to be only for Fortran, is very old)
   * Readline (to come)
